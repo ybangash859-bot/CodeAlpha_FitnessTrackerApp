@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "CodeAlpha Fitness Tracker",
+    "slug": "codealpha-fitness-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.codealpha.fitnesstracker"
+    },
+    "ios": {
+      "bundleIdentifier": "com.codealpha.fitnesstracker"
+    }
+  }
+}
